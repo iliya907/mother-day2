@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="fa">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>روز مادر</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="card">
+        <h1>مامان عزیزم</h1>
+        <p>
+            ...تو زیباترین دلیل لبخند های منی
+            بودنت برای من آرامش و قدرت واقعیست
+            روزت مبارک عزیزترینم
+        </p>
+        <audio id="music" controls autoplay>
+            <source src="music.mp3" type="audio/mp3">
+        </audio>
+    </div>
+    <script>
+        const audio = document.getElementById("music");
+        audio.onloadedmetadata = () => {
+            audio.currentTime = 55;
+            audio.play();
+        };
+    </script>
+</body>
+</html>
